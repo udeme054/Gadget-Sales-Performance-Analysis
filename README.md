@@ -144,3 +144,6 @@ The business generated **$3.1M in sales and $931.9K in profit** at a 30% margin.
 Data Analyst (Entry Level)
 [LinkedIn](#) | [GitHub](#) | [Email](#)
 
+# Project Gallery
+![alt text](https://github.com/udeme054/Gadget-Sales-Performance-Analysis/blob/034f0355babb4dcadf88ebd326f7a09bd5d5e062/Gadget%20Sales%20Performance%20Dashboard.png)
+
