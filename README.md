@@ -142,7 +142,7 @@ The business generated **$3.1M in sales and $931.9K in profit** at a 30% margin.
 ## Author
 **Udeme Jackson**
 Data Analyst (Entry Level)
-[LinkedIn]() | [GitHub](https://github.com/udeme054/Gadget-Sales-Performance-Analysis.git) | [Email](udemejackson2016@gmail.com)
+[LinkedIn](www.linkedin.com/in/udeme-jackson-0a0887144) | [GitHub](https://github.com/udeme054/Gadget-Sales-Performance-Analysis.git) | [Email](udemejackson2016@gmail.com)
 
 # Project Gallery
 ![alt text](https://github.com/udeme054/Gadget-Sales-Performance-Analysis/blob/034f0355babb4dcadf88ebd326f7a09bd5d5e062/Gadget%20Sales%20Performance%20Dashboard.png)
