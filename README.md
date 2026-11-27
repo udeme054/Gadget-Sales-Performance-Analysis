@@ -1,7 +1,7 @@
-# Gadget Sales Performance Dashboard
+# Gadget Sales Performance Analysis
 
 ## Table of Contents
-1. [Project Title](#gadget-sales-performance-dashboard-power-bi)
+1. [Project Title](#gadget-sales-performance-Analysis)
 2. [Project Overview](#project-overview)
 3. [Business Objectives](#business-objectives)
 4. [Business Questions](#business-questions)
